@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Dev Projects</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Dev Projects</h1>
+        <p>Gerenciador de projetos de programação</p>
+        <section class="cards">
+            <div class="card">
+                <span class="sp-total">0</span>
+                <p class="titulo-card">Total de projetos</p>
+            </div>
+            <div class="card">
+                <span class="sp-pendentes">0</span>
+                <p class="titulo-card">Pendentes</p>
+            </div>
+            <div class="card">
+                <span class="sp-concluidos">0</span>
+                <p class="titulo-card">Concluídos</p>
+            </div>
+        </section>
+        <section class="painel-progresso">
+            <p class="titulo-progresso">Progresso geral</p>
+            <p class="porcentagem">0%</p>
+            <div class="barra-progresso">
+                <div class="progresso"></div>
+            </div>
+            <p class="quantidade-projetos">0 Projetos concluídos</p>
+        </section>
+        <div class="cadastro-projeto">
+            <input type="text" placeholder="Digite o nome do projeto" class="nome-projeto">
+            <button type="button" class="btn" onclick="addProjetos()">Adicionar</button>
+        </div>
+
+        <hr>
+        <div class="projects">
+            <h2>Meus projetos</h2>
+            <div class="filtro">
+                <button class="btn-todos">Todos</button>
+                <button class="btn-pendentes">Pendentes</button>
+                <button class="btn-concluidos">Concluídos</button>
+            </div>
+            <ul class="lista-projetos"></ul>
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
